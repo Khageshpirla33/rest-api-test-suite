@@ -1,0 +1,6 @@
+Timestamp,Test Name,Method,Endpoint,Expected Status,Actual Status,Response Time (ms),Result
+2026-12-09 11:29:53,GET Single Post,GET,/posts/1,200,200,231.98,PASS
+2026-12-09 11:29:54,POST Create New Post,POST,/posts,201,201,748.4,PASS
+2026-12-09 11:29:55,PUT Update Existing Post,PUT,/posts/1,200,200,716.42,PASS
+2026-12-09 11:29:56,DELETE Remove Post,DELETE,/posts/1,200,200,777.33,PASS
+2026-12-09 11:29:56,GET Invalid Endpoint (Negative Test),GET,/invalid_route,404,404,337.04,PASS
